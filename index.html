@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="nb">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'">
+    <meta name="description" content="Få hjelp med Dykkeloggen, meld en feil eller send et forslag.">
+    <title>Support for Dykkeloggen</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+            --background: #eff5f8;
+            --surface: #ffffff;
+            --text: #172d3b;
+            --muted: #405663;
+            --line: #cedde5;
+            --link: #00636c;
+            --button: #00636c;
+            --button-text: #ffffff;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --background: #101c25;
+                --surface: #162733;
+                --text: #eef7fb;
+                --muted: #bcced8;
+                --line: #3a5360;
+                --link: #8ee3e9;
+                --button: #9ae5e9;
+                --button-text: #0c2c32;
+            }
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family: system-ui, sans-serif;
+            line-height: 1.55;
+        }
+        main { max-width: 44rem; margin: 0 auto; padding: clamp(1rem, 5vw, 3rem); }
+        header { margin-bottom: 1.75rem; }
+        h1 { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.08; letter-spacing: -.045em; margin: 0 0 .65rem; }
+        h2 { margin: 0 0 .65rem; font-size: 1.35rem; }
+        p { margin: 0 0 .85rem; }
+        header p, .hint { color: var(--muted); }
+        a { color: var(--link); text-underline-offset: .18em; }
+        a:focus-visible, summary:focus-visible { outline: 3px solid var(--link); outline-offset: 4px; }
+        .contact {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 1rem;
+            padding: clamp(1rem, 4vw, 1.5rem);
+        }
+        .button {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            margin: 0 0 .65rem;
+            padding: .6rem 1rem;
+            border-radius: .65rem;
+            color: var(--button-text);
+            background: var(--button);
+            font-weight: 650;
+            text-decoration: none;
+        }
+        .hint { font-size: .94rem; }
+        .contact .hint:last-child { margin: 0; }
+        .questions { margin-top: 2rem; }
+        details { border-top: 1px solid var(--line); }
+        details:last-child { border-bottom: 1px solid var(--line); }
+        summary { cursor: pointer; font-weight: 650; padding: .8rem .1rem; }
+        details p { color: var(--muted); margin: 0 .1rem 1rem; }
+        footer { margin-top: 1.75rem; }
+    </style>
+</head>
+<body>
+<main>
+    <header>
+        <h1>Support for Dykkeloggen</h1>
+        <p>Hjelp med dykkelogg, øvelsesmodus og Apple Watch.</p>
+    </header>
+    <section class="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Kontakt utvikleren</h2>
+        <p>Fortell hva du gjorde, hva som skjedde, og hvilken appversjon og enhet du bruker.
+           Du finner appversjonen under <strong>Innstillinger → Om appen</strong>.</p>
+        <a class="button" href="https://github.com/habotnes/dykkeloggen-support/issues/new">Send et spørsmål eller meld en feil</a>
+        <p class="hint">Du trenger en GitHub-konto for å skrive. Henvendelser er offentlige.
+           Bruk fiktive navn og utelat posisjoner, helseopplysninger og reelle dykkelogger.</p>
+    </section>
+    <section class="questions" aria-labelledby="questions-title">
+        <h2 id="questions-title">Vanlige spørsmål</h2>
+        <details>
+            <summary>Hvor finner jeg originalen i NDBT?</summary>
+            <p>Velg <strong>Åpne hele NDBT 6</strong> på forsiden. I flytskjemaene åpner
+               <strong>Åpne originalskjemaet</strong> den aktuelle PDF-siden.</p>
+        </details>
+        <details>
+            <summary>Hva gjør 113-knappen i øvelsesmodus?</summary>
+            <p><strong>Simuler anrop til 113</strong> registrerer et øvingsvarsel med klokkeslett i øvelsesloggen.</p>
+        </details>
+        <details>
+            <summary>Hvorfor vises ikke de aktive dykkene på Apple Watch?</summary>
+            <p>Kontroller at Apple Watch er sammenkoblet med iPhonen. Åpne Dykkeloggen på begge
+               enhetene og sjekk at det pågår et dykk på iPhonen.</p>
+        </details>
+    </section>
+    <footer>
+        <a href="https://habotnes.github.io/dykkeloggen-personvern/">Personvernerklæring for Dykkeloggen</a>
+    </footer>
+</main>
+</body>
+</html>
